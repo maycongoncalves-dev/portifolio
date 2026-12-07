@@ -34,3 +34,16 @@ Cada prévia possui sua própria estrutura css, js e assets, seguindo o mesmo pa
 - Os formulários das prévias apenas simulam o envio.
 - Os links comerciais da KRYTHOS apontam para o WhatsApp configurado no site atual.
 - Mantenha os arquivos de assets/vendor para preservar a animação inicial da marca.
+
+## Atualização comercial — dezembro de 2026
+
+A página principal recebeu uma evolução de comunicação e conversão:
+
+- Hero com proposta de valor mais direta e chamada principal para conversa.
+- Nova seção de diferenciais comerciais, incluindo escopo claro, contato direto, desenvolvimento personalizado e transparência sobre custos recorrentes.
+- Textos de apresentação do portfólio, investimento e entregáveis refinados.
+- Navegação atualizada para incluir a seção de diferenciais.
+- Metadados canonical e Open Graph alinhados ao domínio atual da Vercel e ao caminho correto da imagem social.
+- FAQ ampliado com a possibilidade de começar por um site e evoluir a solução em etapas.
+
+Os quatro projetos autorais em `previas/` foram preservados sem alterações nesta atualização.
