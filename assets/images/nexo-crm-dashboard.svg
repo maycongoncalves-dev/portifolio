@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="666" viewBox="0 0 1800 666">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101a2a"/><stop offset="1" stop-color="#09111d"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#1a2a40"/><stop offset="1" stop-color="#142236"/></linearGradient>
+ <linearGradient id="accent" x2="1"><stop stop-color="#42d6c5"/><stop offset="1" stop-color="#5b9dff"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1800" height="666" fill="url(#bg)"/>
+<circle cx="1550" cy="80" r="240" fill="#2b8f9a" opacity=".12" filter="url(#shadow)"/>
+<rect x="24" y="24" width="1752" height="618" rx="22" fill="#0d1725" stroke="#2b4059" stroke-width="2"/>
+<rect x="24" y="24" width="280" height="618" rx="22" fill="#111f31"/>
+<text x="62" y="82" fill="#e9f3fb" font-family="Arial" font-size="30" font-weight="700">NEXO</text><text x="166" y="82" fill="#54d4c5" font-family="Arial" font-size="20" font-weight="700">CRM</text>
+<rect x="52" y="116" width="222" height="48" rx="10" fill="#20344b"/><text x="82" y="147" fill="#f0f6fa" font-family="Arial" font-size="19">◈  Dashboard</text>
+<g fill="#8fa5bc" font-family="Arial" font-size="18">
+<text x="82" y="211">♙  Clientes</text><text x="82" y="266">◇  Negociações</text><text x="82" y="321">✓  Tarefas</text><text x="82" y="376">▦  Agenda</text><text x="82" y="431">▥  Relatórios</text><text x="82" y="486">⚙  Configurações</text>
+</g>
+<text x="350" y="83" fill="#f3f7fb" font-family="Arial" font-size="32" font-weight="700">Dashboard</text>
+<text x="350" y="119" fill="#8da2b8" font-family="Arial" font-size="17">Visão geral do seu negócio</text>
+<rect x="1502" y="52" width="220" height="50" rx="10" fill="#20344b"/><text x="1530" y="83" fill="#c6d5e4" font-family="Arial" font-size="17">Últimos 30 dias  ⌄</text>
+<!-- KPI cards -->
+<g>
+ <rect x="350" y="151" width="315" height="142" rx="14" fill="url(#panel)" stroke="#2b4059"/>
+ <rect x="687" y="151" width="315" height="142" rx="14" fill="url(#panel)" stroke="#2b4059"/>
+ <rect x="1024" y="151" width="315" height="142" rx="14" fill="url(#panel)" stroke="#2b4059"/>
+ <rect x="1361" y="151" width="361" height="142" rx="14" fill="url(#panel)" stroke="#2b4059"/>
+ <g fill="#9cb0c4" font-family="Arial" font-size="18"><text x="380" y="190">Total de clientes</text><text x="717" y="190">Negociações ativas</text><text x="1054" y="190">Taxa de conversão</text><text x="1391" y="190">Receita prevista</text></g>
+ <g fill="#f3f7fb" font-family="Arial" font-size="39" font-weight="700"><text x="380" y="247">248</text><text x="717" y="247">36</text><text x="1054" y="247">32,8%</text><text x="1391" y="247">R$ 48.250</text></g>
+ <g fill="#54d4c5" font-family="Arial" font-size="16"><text x="380" y="275">↗ 12,4% este mês</text><text x="717" y="275">↗ 8 novas</text><text x="1054" y="275">↗ 4,2 p.p.</text><text x="1391" y="275">↗ 16,8% este mês</text></g>
+</g>
+<!-- chart -->
+<rect x="350" y="318" width="830" height="286" rx="14" fill="url(#panel)" stroke="#2b4059"/>
+<text x="382" y="361" fill="#f3f7fb" font-family="Arial" font-size="21" font-weight="700">Desempenho comercial</text>
+<text x="382" y="389" fill="#8fa5bc" font-family="Arial" font-size="15">Evolução de oportunidades</text>
+<g stroke="#2d4055" stroke-width="1"><path d="M390 440H1140M390 485H1140M390 530H1140M390 575H1140"/></g>
+<path d="M405 545 C470 520 490 530 550 490 S650 500 705 455 S815 465 870 420 S970 455 1025 400 S1090 420 1140 380" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
+<path d="M405 545 C470 520 490 530 550 490 S650 500 705 455 S815 465 870 420 S970 455 1025 400 S1090 420 1140 380 L1140 575 L405 575Z" fill="#42d6c5" opacity=".08"/>
+<g fill="#8fa5bc" font-family="Arial" font-size="14"><text x="400" y="592">01</text><text x="580" y="592">07</text><text x="760" y="592">14</text><text x="940" y="592">21</text><text x="1110" y="592">30</text></g>
+<!-- tasks -->
+<rect x="1204" y="318" width="518" height="286" rx="14" fill="url(#panel)" stroke="#2b4059"/>
+<text x="1236" y="361" fill="#f3f7fb" font-family="Arial" font-size="21" font-weight="700">Atividades recentes</text>
+<g font-family="Arial">
+ <circle cx="1248" cy="415" r="8" fill="#54d4c5"/><text x="1274" y="420" fill="#e5edf5" font-size="17">Novo cliente cadastrado</text><text x="1274" y="445" fill="#8fa5bc" font-size="14">Mariana Costa · há 12 min</text>
+ <circle cx="1248" cy="485" r="8" fill="#6c9fff"/><text x="1274" y="490" fill="#e5edf5" font-size="17">Negociação atualizada</text><text x="1274" y="515" fill="#8fa5bc" font-size="14">Projeto institucional · há 1 h</text>
+ <circle cx="1248" cy="555" r="8" fill="#d7a76a"/><text x="1274" y="560" fill="#e5edf5" font-size="17">Tarefa concluída</text><text x="1274" y="585" fill="#8fa5bc" font-size="14">Enviar proposta comercial · hoje</text>
+</g>
+</svg>

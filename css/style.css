@@ -597,14 +597,14 @@ img, svg { display: block; max-width: 100%; }
   border-top: 1px solid var(--line-dark);
 }
 
-.portfolio-creative { --project-accent: #ff7a27; }
-.portfolio-performance { --project-accent: #b9ff38; }
-.portfolio-wellness { --project-accent: #a9c2af; }
-.portfolio-bowling { --project-accent: #ff5a67; }
+.portfolio-elan { --project-accent: #c6a77d; }
+.portfolio-psychology { --project-accent: #c69b7c; }
+.portfolio-nutrition { --project-accent: #91b28d; }
+.portfolio-nexo { --project-accent: #54d4c5; }
 
 .portfolio-card figure {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 2.35 / 1;
   margin: 0;
   overflow: hidden;
   background: var(--bathyal);
@@ -625,7 +625,8 @@ img, svg { display: block; max-width: 100%; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: saturate(.82) contrast(1.04) brightness(.87);
+  object-position: center 43%;
+  filter: saturate(.9) contrast(1.02) brightness(.94);
   transition: transform .9s var(--ease-current), filter .65s ease;
 }
 
@@ -648,8 +649,11 @@ img, svg { display: block; max-width: 100%; }
   transition: opacity .3s, transform .45s var(--ease-current);
 }
 
-.portfolio-card:hover figure img { transform: scale(1.027); filter: saturate(.98) contrast(1.03) brightness(.96); }
-.portfolio-card:hover figure > span { transform: none; opacity: 1; }
+.portfolio-card:hover figure img,
+.portfolio-card:focus-visible figure img { transform: scale(1.027); filter: saturate(.98) contrast(1.03) brightness(.96); }
+.portfolio-card:hover figure > span,
+.portfolio-card:focus-visible figure > span { transform: none; opacity: 1; }
+.portfolio-card:focus-visible { outline: 2px solid var(--project-accent); outline-offset: 6px; }
 
 .portfolio-card-copy {
   min-height: 285px;
